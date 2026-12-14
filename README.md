@@ -1,6 +1,6 @@
 # HIV Drug Resistance & Salvage Studio
 
-**Live Workbench:** [https://adilk83.github.io/HIV_Drug_Resistance/](https://adilk83.github.io/HIV_Drug_Resistance/)
+**Live Workbench:** [Open HIV Drug Resistance & Salvage Studio/](https://adilk83.github.io/HIV_Drug_Resistance/)
 
 An interactive, offline-capable clinical decision-support and educational workbench for HIV-1 genotypic resistance interpretation, epistasis analysis, and salvage antiretroviral therapy (ART) regimen construction. Built as a zero-dependency, single-file web application (`index.html`) for bedside teaching, infectious diseases fellowship training, and academic case simulation.
 
