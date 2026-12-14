@@ -36,15 +36,6 @@ An interactive, offline-capable clinical decision-support and educational workbe
 * Interactive accordions for high-yield fellowship traps, assay triage (`Sanger`, `NGS`, `PhenoSense`, `Proviral DNA`, `Coreceptor Tropism`), low-level viremia (`LLV`) vs. virologic failure management, special population DDI tables, and HIV-2 / non-B subtype pearls.
 
 ---
-
-## Deployment & Local Use
-
-* **GitHub Pages:** Rename `hiv_salvage_studio.html` to `index.html` in the repository root and deploy from the `main` branch (`/` root) in **Settings → Pages**.
-* **Offline / Local Browser:** Download `index.html` and open it directly in any modern desktop or mobile browser (Chrome, Safari, Firefox, Edge). No build step, server, or internet connection is required.
-* **Privacy:** All genotype entries, clinical flags, and custom XMLs remain locally in the browser's `localStorage` and are never transmitted externally. A one-click **Erase all saved data from this browser** control is included in the **References** tab for shared workstations.
-
----
-
 ## Disclaimer
 
 For clinical decision-support, academic reference, and educational simulation only. Always correlate outputs with official laboratory reports, full patient treatment histories, and current NIH/DHHS, WHO, or local HIV treatment guidelines.
